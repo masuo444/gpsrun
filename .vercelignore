@@ -11,3 +11,8 @@ screenshots/
 それでも挑戦し続ける理由2.HEIC
 .git
 english-manga/
+# 志水さん向けの依頼メモ・開発用の生成物は公開しない（2026-12-01 DNS依頼の.mdが公開されていた）
+_*.md
+_*.txt
+__pycache__/
+CLAUDE.md
