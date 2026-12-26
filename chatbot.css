@@ -253,6 +253,27 @@
     font-weight: 500;
 }
 
+/* ---- Links in answers ---- */
+.saqt-msg-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+    white-space: normal;
+}
+
+.saqt-msg-links a {
+    display: inline-block;
+    padding: 7px 13px;
+    border-radius: 50px;
+    background: var(--saqt-primary, #FFE500);
+    color: #0A0A0A;
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-decoration: none;
+}
+
 /* ---- Typing ---- */
 .saqt-typing {
     display: flex;

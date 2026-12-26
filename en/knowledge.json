@@ -1,82 +1,1392 @@
 {
   "settings": {
     "bot_name": "GPS RUNNER Support",
-    "greeting": "Hi! Feel free to ask me anything about GPS RUNNER Naoki Shimizu 😊",
-    "fallback": "Sorry, I couldn't find an answer to that. Please contact us via the form below and Naoki will get back to you!",
-    "quick_replies": ["Request a talk", "Pricing", "Become a supporter", "What is GPS art?"],
-    "fallback_url": "/en/contact.html",
-    "fallback_url_label": "Go to Contact Form"
+    "greeting": "Hi! Feel free to ask me anything about GPS RUNNER Naoki Shimizu",
+    "suggest": "Did you mean one of these?\nPick the closest one below, or try rephrasing your question.",
+    "fallback": "Sorry, I don't have an answer to that.\nPick a topic below, or send us a message through the contact form.",
+    "fallback_links": [
+      {
+        "label": "Contact form",
+        "url": "/en/contact.html"
+      }
+    ],
+    "menu": [
+      "lecture",
+      "price",
+      "support",
+      "art",
+      "manga",
+      "contact"
+    ],
+    "stopwords": [
+      "a",
+      "an",
+      "the",
+      "is",
+      "are",
+      "was",
+      "were",
+      "be",
+      "do",
+      "does",
+      "did",
+      "can",
+      "could",
+      "will",
+      "would",
+      "i",
+      "you",
+      "he",
+      "his",
+      "him",
+      "she",
+      "it",
+      "we",
+      "they",
+      "my",
+      "me",
+      "your",
+      "what",
+      "which",
+      "who",
+      "where",
+      "when",
+      "why",
+      "how",
+      "to",
+      "of",
+      "in",
+      "on",
+      "at",
+      "for",
+      "from",
+      "with",
+      "and",
+      "or",
+      "this",
+      "that",
+      "there",
+      "about",
+      "tell",
+      "please",
+      "some",
+      "any",
+      "has",
+      "have",
+      "had",
+      "naoki",
+      "shimizu",
+      "gps",
+      "runner",
+      "s"
+    ],
+    "ui": {
+      "open": "Open chat",
+      "close": "Close chat",
+      "status": "Automated replies",
+      "placeholder": "Type your question...",
+      "send": "Send",
+      "footer": "GPS RUNNER Official Support"
+    }
   },
   "entries": [
     {
-      "id": "1",
-      "category": "GPS Art",
-      "keywords": ["gps art", "gps", "art", "drawing", "map", "run", "running", "what is"],
-      "questions": ["What is GPS art?", "What does a GPS runner do?", "How does GPS art work?"],
-      "answer": "GPS art is the practice of running specific routes using a smartphone GPS app to draw pictures or letters on a map.\n\nNaoki Shimizu established this as the 'world's first profession.' He has created ~1,700 artworks across 26 countries, covering over 20,000km."
+      "id": "hello",
+      "topic": "",
+      "keywords": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening"
+      ],
+      "questions": [],
+      "answer": "Hi there!\nAsk me about GPS art, booking a talk or event, or becoming a supporter."
     },
     {
-      "id": "2",
-      "category": "Profile",
-      "keywords": ["naoki", "shimizu", "profile", "who", "biography", "about"],
-      "questions": ["Who is Naoki Shimizu?", "Tell me about GPS RUNNER"],
-      "answer": "Naoki Shimizu (born 1987, Hyogo, Japan) is the world's first professional GPS Runner.\n\nHe was a primary school teacher before becoming a full-time GPS artist in 2019.\n\nHis mission: to create a 'non-competitive' running culture. Motto: RUN FOR SMILE.\n\nFeatured in 160+ media outlets, active in 26 countries."
+      "id": "thanks",
+      "topic": "",
+      "keywords": [
+        "thanks",
+        "thank you",
+        "thx",
+        "bye",
+        "got it"
+      ],
+      "questions": [],
+      "answer": "You're welcome!\nAsk me anything else, anytime. RUN FOR SMILE!"
     },
     {
-      "id": "3",
-      "category": "Bookings",
-      "keywords": ["book", "booking", "invite", "request", "talk", "speech", "event", "hire", "workshop"],
-      "questions": ["How do I book a talk?", "Can I invite Naoki to my event?"],
-      "answer": "Thank you for your interest!\n\nServices available:\n・Motivational talks (schools, companies, local governments)\n・GPS Plogging Art Walk\n・GPS Walk & Run event\n\nAvailable nationwide, overseas, and online. Please contact us 1–2 months in advance.\n\nUse the contact form to get in touch!"
+      "id": "bot",
+      "topic": "",
+      "keywords": [
+        "bot",
+        "robot",
+        "are you human",
+        "are you ai",
+        "are you naoki",
+        "real person"
+      ],
+      "questions": [
+        "Who are you?"
+      ],
+      "answer": "I give automated answers based on this website.\nTo reach Naoki himself, please use the contact form.",
+      "links": [
+        {
+          "label": "Contact form",
+          "url": "/en/contact.html"
+        }
+      ]
     },
     {
-      "id": "4",
-      "category": "Pricing",
-      "keywords": ["price", "pricing", "cost", "fee", "how much", "rate", "charge"],
-      "questions": ["How much does a talk cost?", "What are your fees?"],
-      "answer": "Pricing varies depending on the content, scale, and location.\n\nWe're happy to discuss options within your budget — just let us know what you have in mind.\n\n👉 Reach out via the contact form and mention your budget for a faster response!"
+      "id": "art",
+      "topic": "art",
+      "chip": "What is GPS art?",
+      "keywords": [
+        "what+gps art",
+        "explain+gps art",
+        "what+gps runner+do"
+      ],
+      "weak": [
+        "gps art",
+        "art"
+      ],
+      "questions": [
+        "What is GPS art?",
+        "What does a GPS runner do?",
+        "How does GPS art work?"
+      ],
+      "answer": "GPS art means drawing pictures or letters on a map with the trail recorded by a smartphone GPS app as you run or walk.\n\nNaoki Shimizu created the world's first profession of \"GPS Runner\" and has drawn around 1,700 works across 26 countries.",
+      "links": [
+        {
+          "label": "See the artworks",
+          "url": "/en/arts.html"
+        }
+      ],
+      "next": [
+        "howto",
+        "stats",
+        "first",
+        "walkrun"
+      ]
     },
     {
-      "id": "5",
-      "category": "Support Plan",
-      "keywords": ["support", "supporter", "sponsor", "donate", "monthly", "membership", "back"],
-      "questions": ["How can I support Naoki?", "Tell me about the support plan"],
-      "answer": "Thank you for wanting to support the journey!\n\n【Monthly Support Plans】\n■ THANK YOU: ¥390/month\n  Monthly activity report + Supporters Wall listing\n\n■ DOUBLE THANKS: ¥780/month (Most popular)\n  Above + exclusive photos & videos\n\n■ PERSONAL SPONSOR: ¥3,900/month\n  Above + annual limited goods + GOLD badge\n\nAll plans can be cancelled anytime. See the SUPPORT page for details!"
+      "id": "howto",
+      "topic": "art",
+      "chip": "Can I try it myself?",
+      "keywords": [
+        "app",
+        "apps",
+        "try it",
+        "beginner",
+        "how+make",
+        "how+draw",
+        "how+create",
+        "how+start",
+        "myself"
+      ],
+      "questions": [
+        "How do I make GPS art?",
+        "Which app do I use?",
+        "Can beginners do it?"
+      ],
+      "answer": "Install a free GPS app on your phone and walk or run along a planned route. Your trail becomes the picture.\n\nAt events, Naoki designs the route and shows everyone how to use the app. Walking is enough, so it suits people who are not sporty too.",
+      "links": [
+        {
+          "label": "See services",
+          "url": "/en/offer.html"
+        }
+      ],
+      "next": [
+        "join",
+        "walkrun",
+        "works"
+      ]
     },
     {
-      "id": "6",
-      "category": "Media",
-      "keywords": ["tv", "television", "media", "news", "magazine", "press", "coverage", "featured"],
-      "questions": ["Has Naoki been on TV?", "What media coverage has he had?"],
-      "answer": "Yes! Featured in 160+ media outlets.\n\nHighlights:\n・Kansai TV 'Yoi Don!' — designated as a Living National Treasure (2025)\n・Guest at Expo 2025 Osaka\n・Various TV, newspapers, and web media\n\nVisit the WORKS page to see more!"
+      "id": "first",
+      "topic": "profile",
+      "chip": "How did it all start?",
+      "keywords": [
+        "how+began",
+        "how+begin",
+        "first artwork",
+        "first work",
+        "teacher",
+        "why+start",
+        "when+start",
+        "how+it+start",
+        "quit"
+      ],
+      "questions": [
+        "How did it all start?",
+        "When did he start?",
+        "Why did he leave teaching?"
+      ],
+      "answer": "It began in February 2016. Naoki, then an elementary school teacher, drew \"LOVE\" across the city of Nishinomiya on Valentine's Day.\n\nHe turned professional as a GPS Runner in April 2019. You can also read the story as a manga.",
+      "links": [
+        {
+          "label": "Read the manga",
+          "url": "/en/manga.html"
+        },
+        {
+          "label": "Profile",
+          "url": "/en/profile.html"
+        }
+      ],
+      "next": [
+        "profile",
+        "mission",
+        "manga"
+      ]
     },
     {
-      "id": "7",
-      "category": "Global Activities",
-      "keywords": ["country", "countries", "overseas", "abroad", "global", "international", "world", "travel", "where"],
-      "questions": ["Which countries has he visited?", "Does Naoki work internationally?"],
-      "answer": "Yes! Naoki has been active in 26 countries.\n\nHighlights:\n・Taiwan: circumnavigation 1,135km (24 consecutive marathon days)\n・Peru: alpaca land art (4,600km)\n・Europe & Asia: various artworks\n\nSee the GLOBAL page for the full story!"
+      "id": "profile",
+      "topic": "profile",
+      "chip": "Who is Naoki Shimizu?",
+      "keywords": [
+        "profile",
+        "biography",
+        "bio",
+        "how old",
+        "age",
+        "born",
+        "background",
+        "who+naoki",
+        "who+he",
+        "who+shimizu"
+      ],
+      "weak": [
+        "naoki",
+        "shimizu"
+      ],
+      "questions": [
+        "Who is Naoki Shimizu?",
+        "Tell me about Naoki"
+      ],
+      "answer": "Naoki Shimizu was born in 1987 in Nishinomiya, Hyogo, Japan.\nAfter working at a construction consultancy and as an elementary school teacher, he became the world's first professional GPS Runner in April 2019.\n\nHis mission is to create a \"non-competitive\" running culture.",
+      "links": [
+        {
+          "label": "Profile",
+          "url": "/en/profile.html"
+        }
+      ],
+      "next": [
+        "first",
+        "mission",
+        "media",
+        "sns"
+      ]
     },
     {
-      "id": "8",
-      "category": "Contact",
-      "keywords": ["contact", "email", "reach", "message", "get in touch", "inquiry"],
-      "questions": ["How do I contact Naoki?", "What's the best way to reach out?"],
-      "answer": "You can reach us through:\n\n・Contact form: official.gps-run.com/en/contact.html\n・Email: gpsrunnaoki@gmail.com\n・Instagram: @gps_naoki\n・YouTube: @gpsrunnertv\n\nWe look forward to hearing from you!"
+      "id": "mission",
+      "topic": "profile",
+      "chip": "What does \"non-competitive\" mean?",
+      "keywords": [
+        "mission",
+        "motto",
+        "competitive",
+        "run for smile",
+        "philosophy",
+        "goal"
+      ],
+      "questions": [
+        "What is his mission?",
+        "Why does he run?"
+      ],
+      "answer": "Naoki's mission is to create a \"non-competitive\" running culture, and his motto is \"RUN FOR SMILE\".\n\nIt means running for smiles and creativity rather than times or rankings, whatever your age or fitness.",
+      "links": [
+        {
+          "label": "Profile",
+          "url": "/en/profile.html"
+        }
+      ],
+      "next": [
+        "art",
+        "first",
+        "lecture"
+      ]
     },
     {
-      "id": "9",
-      "category": "Social Media",
-      "keywords": ["instagram", "youtube", "social", "follow", "sns", "facebook", "channel"],
-      "questions": ["Is Naoki on social media?", "What's his YouTube channel?"],
-      "answer": "Yes! Follow along on:\n\n📸 Instagram: @gps_naoki\n▶️ YouTube: @gpsrunnertv\n👍 Facebook: naoki.shimizu.526\n\nFollow for the latest runs, artworks, and adventures!"
+      "id": "stats",
+      "topic": "art",
+      "chip": "How many works and km?",
+      "keywords": [
+        "how many+works",
+        "how many+artworks",
+        "how many+km",
+        "how many+kilometers",
+        "how many+miles",
+        "how far",
+        "total distance",
+        "distance"
+      ],
+      "questions": [
+        "How many artworks has he made?",
+        "How far has he run?"
+      ],
+      "answer": "Around 1,700 works in 26 countries, covering roughly 20,000 km (as of October 2026).",
+      "links": [
+        {
+          "label": "See the artworks",
+          "url": "/en/arts.html"
+        }
+      ],
+      "next": [
+        "works",
+        "countries",
+        "peru"
+      ]
     },
     {
-      "id": "10",
-      "category": "Events",
-      "keywords": ["join", "participate", "event", "run with", "plogging", "walk", "together"],
-      "questions": ["Can I join an event?", "How do I run with Naoki?"],
-      "answer": "We'd love to have you!\n\nNaoki hosts GPS Walk & Run events and Plogging (running + litter-picking) events open to everyone.\n\nEvent info is posted on Instagram (@gps_naoki) and the website.\n\nCompanies and groups are welcome to organize a private event too — just ask!"
+      "id": "works",
+      "topic": "art",
+      "chip": "Show me the artworks",
+      "keywords": [
+        "artwork",
+        "works",
+        "gallery",
+        "portfolio",
+        "drawings",
+        "famous"
+      ],
+      "questions": [
+        "Where can I see the artworks?",
+        "What is his most famous work?"
+      ],
+      "answer": "You can see the works on the ARTS page.\n\nHighlights include the 4,600 km alpaca drawn across Peru and Shohei Ohtani in Los Angeles. The very first one was \"LOVE\" in Nishinomiya.",
+      "links": [
+        {
+          "label": "ARTS page",
+          "url": "/en/arts.html"
+        }
+      ],
+      "next": [
+        "peru",
+        "america",
+        "europe"
+      ]
+    },
+    {
+      "id": "lecture",
+      "topic": "booking",
+      "chip": "Book a talk",
+      "keywords": [
+        "lecture",
+        "talk",
+        "speech",
+        "speaker",
+        "speaking",
+        "keynote",
+        "seminar",
+        "workshop",
+        "presentation"
+      ],
+      "questions": [
+        "I want to book a talk",
+        "Can he speak at our school?"
+      ],
+      "answer": "Thank you for your interest!\n\nNaoki speaks to schools, companies and local governments about dreams and challenges, his adventures in 26 countries, and non-competitive running. Each talk is tailored to the audience.\n\nHe can travel anywhere in Japan and has experience overseas. Online talks are available too.",
+      "links": [
+        {
+          "label": "See services",
+          "url": "/en/offer.html"
+        },
+        {
+          "label": "Contact form",
+          "url": "/en/contact.html"
+        }
+      ],
+      "next": [
+        "lecture_price",
+        "leadtime",
+        "flow",
+        "area"
+      ]
+    },
+    {
+      "id": "request",
+      "topic": "booking",
+      "chip": "Book an event",
+      "keywords": [
+        "book",
+        "booking",
+        "hire",
+        "invite",
+        "event",
+        "collaborate",
+        "collaboration",
+        "services",
+        "commission"
+      ],
+      "questions": [
+        "Can I invite Naoki to my event?",
+        "What services do you offer?",
+        "I would like to collaborate"
+      ],
+      "answer": "There are three main services:\n\n・Lectures\n・GPS Plogging Art Walk\n・GPS Walk & Run\n\nMedia appearances and collaborations are welcome too. Even \"Is this possible?\" is a great starting point.",
+      "links": [
+        {
+          "label": "See services",
+          "url": "/en/offer.html"
+        },
+        {
+          "label": "Contact form",
+          "url": "/en/contact.html"
+        }
+      ],
+      "next": [
+        "lecture",
+        "plogging",
+        "walkrun",
+        "lecture_price"
+      ]
+    },
+    {
+      "id": "price",
+      "topic": "",
+      "chip": "Pricing",
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "fee",
+        "fees",
+        "how much",
+        "rate",
+        "rates",
+        "charge",
+        "budget",
+        "quote"
+      ],
+      "questions": [
+        "How much does it cost?",
+        "What are your fees?"
+      ],
+      "answer": "Which one would you like to know about?\n\n・Talks and events: quoted individually, depending on content, scale and location\n・Monthly support: three plans at ¥390, ¥780 and ¥3,900",
+      "next": [
+        "lecture_price",
+        "support",
+        "flow"
+      ],
+      "by_topic": {
+        "booking": "lecture_price",
+        "support": "support"
+      }
+    },
+    {
+      "id": "lecture_price",
+      "topic": "booking",
+      "chip": "Cost of a talk or event",
+      "keywords": [
+        "talk+cost",
+        "talk+price",
+        "talk+fee",
+        "talk+how much",
+        "lecture+cost",
+        "lecture+price",
+        "lecture+fee",
+        "lecture+how much",
+        "event+cost",
+        "event+price",
+        "event+how much",
+        "book+cost",
+        "book+how much"
+      ],
+      "weak": [
+        "price",
+        "cost",
+        "fee",
+        "fees",
+        "how much",
+        "budget",
+        "quote"
+      ],
+      "questions": [
+        "How much does a talk cost?",
+        "How much does an event cost?"
+      ],
+      "answer": "Fees for talks and events depend on content, scale and location, and we can work with your budget.\n\nWhen you contact us, please include your preferred date, audience, number of people and budget.",
+      "links": [
+        {
+          "label": "Contact form",
+          "url": "/en/contact.html"
+        }
+      ],
+      "next": [
+        "flow",
+        "leadtime",
+        "area"
+      ]
+    },
+    {
+      "id": "leadtime",
+      "topic": "booking",
+      "chip": "How far in advance?",
+      "keywords": [
+        "in advance",
+        "how early",
+        "deadline",
+        "short notice",
+        "urgent",
+        "next month",
+        "schedule"
+      ],
+      "questions": [
+        "How far in advance should I inquire?"
+      ],
+      "answer": "1–2 months in advance is ideal.\nShorter lead times may be possible depending on the schedule, so please ask.",
+      "links": [
+        {
+          "label": "Contact form",
+          "url": "/en/contact.html"
+        }
+      ],
+      "next": [
+        "flow",
+        "lecture_price",
+        "area"
+      ]
+    },
+    {
+      "id": "area",
+      "topic": "booking",
+      "chip": "Can he come to us?",
+      "keywords": [
+        "online",
+        "remote",
+        "zoom",
+        "anywhere",
+        "travel to",
+        "come to",
+        "abroad+talk",
+        "abroad+event"
+      ],
+      "questions": [
+        "Can he come to my country?",
+        "Are online talks available?"
+      ],
+      "answer": "Yes, Naoki can travel anywhere in Japan and has held activities overseas.\nOnline talks are available too.",
+      "links": [
+        {
+          "label": "Contact form",
+          "url": "/en/contact.html"
+        }
+      ],
+      "next": [
+        "lecture_price",
+        "leadtime",
+        "flow"
+      ]
+    },
+    {
+      "id": "capacity",
+      "topic": "booking",
+      "chip": "How many people can join?",
+      "keywords": [
+        "how many people",
+        "how many participants",
+        "group size",
+        "capacity",
+        "small group",
+        "large group",
+        "participant limit"
+      ],
+      "questions": [
+        "Is there a participant limit?"
+      ],
+      "answer": "Anything from a small group to several hundred people.\n\nAn event for Co-op Kobe had about 250 participants across 16 locations at the same time.",
+      "links": [
+        {
+          "label": "See services",
+          "url": "/en/offer.html"
+        }
+      ],
+      "next": [
+        "plogging",
+        "walkrun",
+        "lecture_price"
+      ]
+    },
+    {
+      "id": "flow",
+      "topic": "booking",
+      "chip": "How does booking work?",
+      "keywords": [
+        "how+book",
+        "booking process",
+        "process",
+        "steps"
+      ],
+      "questions": [
+        "How does booking work?",
+        "What are the steps?"
+      ],
+      "answer": "1. Inquiry: tell us your dates, goals and audience\n2. Consultation and proposal\n3. Preparation\n4. The event",
+      "links": [
+        {
+          "label": "Contact form",
+          "url": "/en/contact.html"
+        }
+      ],
+      "next": [
+        "leadtime",
+        "lecture_price",
+        "area"
+      ]
+    },
+    {
+      "id": "plogging",
+      "topic": "booking",
+      "chip": "What is GPS Plogging?",
+      "keywords": [
+        "plogging",
+        "litter",
+        "trash",
+        "garbage",
+        "cleanup",
+        "clean up",
+        "sdg",
+        "sdgs",
+        "environment"
+      ],
+      "questions": [
+        "What is GPS plogging?"
+      ],
+      "answer": "In a GPS Plogging Art Walk, participants pick up litter as they walk, and their route draws art on the map.\n\nAll ages can join. Past partners include Co-op Kobe, Miyagi Prefecture and the Takarazuka Lions Club.",
+      "links": [
+        {
+          "label": "See services",
+          "url": "/en/offer.html"
+        },
+        {
+          "label": "Contact form",
+          "url": "/en/contact.html"
+        }
+      ],
+      "next": [
+        "capacity",
+        "lecture_price",
+        "walkrun"
+      ]
+    },
+    {
+      "id": "walkrun",
+      "topic": "booking",
+      "chip": "What is GPS Walk & Run?",
+      "keywords": [
+        "kids+join",
+        "kids+participate",
+        "children+join",
+        "children+participate",
+        "seniors+join",
+        "walk",
+        "walking",
+        "wheelchair",
+        "kids",
+        "children",
+        "seniors",
+        "elderly",
+        "team building",
+        "family"
+      ],
+      "questions": [
+        "What is GPS Walk & Run?",
+        "Can children or seniors join?"
+      ],
+      "answer": "It is an event where everyone walks or runs to draw art on the map.\n\n・Walk: 1–2 hours, 3–4 km, all ages\n・Run: 1–6 hours, 5–42 km, for runners\n\nRoutes can be designed for families and wheelchair users.",
+      "links": [
+        {
+          "label": "See services",
+          "url": "/en/offer.html"
+        },
+        {
+          "label": "Contact form",
+          "url": "/en/contact.html"
+        }
+      ],
+      "next": [
+        "capacity",
+        "lecture_price",
+        "plogging"
+      ]
+    },
+    {
+      "id": "join",
+      "topic": "event",
+      "chip": "Join an event",
+      "keywords": [
+        "join",
+        "participate",
+        "run with",
+        "run together",
+        "next event",
+        "upcoming",
+        "meet naoki"
+      ],
+      "questions": [
+        "Can I join an event?",
+        "When is the next event?"
+      ],
+      "answer": "We'd love to run with you!\nEvents are announced on Instagram (@gps_naoki) and the NEWS page. Please check there for the latest dates.",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/gps_naoki/"
+        },
+        {
+          "label": "NEWS",
+          "url": "/en/news.html"
+        }
+      ],
+      "next": [
+        "walkrun",
+        "plogging",
+        "howto"
+      ]
+    },
+    {
+      "id": "support",
+      "topic": "support",
+      "chip": "Become a supporter",
+      "keywords": [
+        "support",
+        "supporter",
+        "donate",
+        "donation",
+        "monthly",
+        "membership",
+        "member",
+        "390",
+        "780",
+        "3900",
+        "support+how much",
+        "support+cost",
+        "supporter+cost",
+        "plan+cost",
+        "plan+how much",
+        "support+price",
+        "membership+cost",
+        "membership+how much"
+      ],
+      "weak": [
+        "plan",
+        "plans",
+        "how much",
+        "cost",
+        "price"
+      ],
+      "questions": [
+        "How can I support Naoki?",
+        "Tell me about the support plans"
+      ],
+      "answer": "Thank you! There are three monthly plans.\n\n■ THANK YOU: ¥390/month\nYour name on the supporter list, members-only articles\n\n■ DOUBLE THANKS: ¥780/month\nThe above + members-only articles on media appearances and more\n\n■ PREMIUM SUPPORTER: ¥3,900/month\nThe above + a thank-you video every March 9 and an invitation to the supporter meetup (Osaka or Tokyo)\n\nSign-up is through note Membership. Cancel anytime.",
+      "links": [
+        {
+          "label": "See support plans",
+          "url": "/en/support.html"
+        },
+        {
+          "label": "Join on note",
+          "url": "https://note.com/gps_naoki/membership/join"
+        }
+      ],
+      "next": [
+        "payment",
+        "cancel",
+        "premium",
+        "sponsor"
+      ]
+    },
+    {
+      "id": "payment",
+      "topic": "support",
+      "chip": "Payment methods",
+      "keywords": [
+        "pay",
+        "payment",
+        "credit card",
+        "card",
+        "paypay",
+        "paypal",
+        "checkout"
+      ],
+      "questions": [
+        "What payment methods are accepted?"
+      ],
+      "answer": "Monthly support is handled through note Membership. Available payment methods are shown on note's checkout page, and billing renews automatically each month.",
+      "links": [
+        {
+          "label": "See support plans",
+          "url": "/en/support.html"
+        }
+      ],
+      "next": [
+        "cancel",
+        "refund",
+        "support"
+      ]
+    },
+    {
+      "id": "cancel",
+      "topic": "support",
+      "chip": "Can I cancel?",
+      "keywords": [
+        "cancel",
+        "unsubscribe",
+        "quit+plan",
+        "stop+plan",
+        "stop+membership"
+      ],
+      "questions": [
+        "Can I cancel anytime?",
+        "How do I cancel?"
+      ],
+      "answer": "Yes, you can cancel anytime from your note membership settings, with no cancellation fee. You can restart anytime too.\n\nFees already paid are not refundable.",
+      "links": [
+        {
+          "label": "See support plans",
+          "url": "/en/support.html"
+        },
+        {
+          "label": "Contact form",
+          "url": "/en/contact.html"
+        }
+      ],
+      "next": [
+        "refund",
+        "payment",
+        "support"
+      ]
+    },
+    {
+      "id": "refund",
+      "topic": "support",
+      "chip": "Refunds",
+      "keywords": [
+        "refund",
+        "money back"
+      ],
+      "questions": [
+        "Can I get a refund?"
+      ],
+      "answer": "Monthly support fees already paid cannot be refunded, but you can cancel anytime.\n\nFor talks and events, please ask through the contact form.",
+      "links": [
+        {
+          "label": "Contact form",
+          "url": "/en/contact.html"
+        }
+      ],
+      "next": [
+        "cancel",
+        "payment"
+      ]
+    },
+    {
+      "id": "premium",
+      "topic": "support",
+      "chip": "Premium benefits",
+      "keywords": [
+        "premium",
+        "meetup",
+        "thank you video",
+        "march 9",
+        "benefit",
+        "benefits",
+        "perks",
+        "reward"
+      ],
+      "questions": [
+        "When is the Premium Supporter meetup?",
+        "When does the thank-you video arrive?"
+      ],
+      "answer": "Premium Supporters (¥3,900/month) receive:\n\n・A thank-you video every March 9, from somewhere on Earth\n・An invitation to the Premium Supporter meetup (Osaka or Tokyo)\n\nThe meetup date and place are not fixed in advance. Eligible supporters will be notified.",
+      "links": [
+        {
+          "label": "See support plans",
+          "url": "/en/support.html"
+        }
+      ],
+      "next": [
+        "support",
+        "payment",
+        "cancel"
+      ]
+    },
+    {
+      "id": "articles",
+      "topic": "support",
+      "chip": "Where are the articles?",
+      "keywords": [
+        "articles",
+        "article",
+        "note",
+        "members only"
+      ],
+      "questions": [
+        "Where can I read the members-only articles?"
+      ],
+      "answer": "Members-only articles are published on note Membership, with extra reports during live projects.",
+      "links": [
+        {
+          "label": "Open note",
+          "url": "https://note.com/gps_naoki/membership/join"
+        }
+      ],
+      "next": [
+        "support",
+        "cancel"
+      ]
+    },
+    {
+      "id": "sponsor",
+      "topic": "support",
+      "chip": "Corporate sponsorship",
+      "keywords": [
+        "sponsor",
+        "sponsorship",
+        "corporate",
+        "company+support",
+        "partnership"
+      ],
+      "questions": [
+        "Can our company sponsor Naoki?"
+      ],
+      "answer": "Corporate sponsorships are welcome. Please get in touch through the contact form.",
+      "links": [
+        {
+          "label": "Contact form",
+          "url": "/en/contact.html"
+        },
+        {
+          "label": "See services",
+          "url": "/en/offer.html"
+        }
+      ],
+      "next": [
+        "request",
+        "support",
+        "project"
+      ]
+    },
+    {
+      "id": "project",
+      "topic": "project",
+      "chip": "What is ELEVEN RUN 2026?",
+      "keywords": [
+        "eleven run",
+        "11 countries",
+        "eleven countries",
+        "project",
+        "crowdfunding",
+        "world cup",
+        "south america",
+        "americas",
+        "right now",
+        "currently",
+        "one time"
+      ],
+      "questions": [
+        "What is ELEVEN RUN 2026?",
+        "What is he doing now?"
+      ],
+      "answer": "ELEVEN RUN 2026 is Naoki's 11th-year project: GPS art across 11 countries in the Americas, from the USA to Brazil, on a one-way ticket.\n\nSee the PROJECT page for one-time support, and Instagram for the latest.",
+      "links": [
+        {
+          "label": "PROJECT page",
+          "url": "/en/special.html"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/gps_naoki/"
+        }
+      ],
+      "next": [
+        "support",
+        "payment",
+        "countries"
+      ]
+    },
+    {
+      "id": "countries",
+      "topic": "world",
+      "chip": "Which countries?",
+      "keywords": [
+        "country",
+        "countries",
+        "overseas",
+        "abroad",
+        "international",
+        "world",
+        "global"
+      ],
+      "questions": [
+        "Which countries has he visited?",
+        "Where has he run?"
+      ],
+      "answer": "Naoki has run in 26 countries.\n\n・Taiwan: a 1,135 km lap of the island (24 marathons in 24 days)\n・Peru: a 4,600 km alpaca\n・Works in Europe, the USA, Hong Kong and more",
+      "links": [
+        {
+          "label": "GLOBAL page",
+          "url": "/en/global.html"
+        }
+      ],
+      "next": [
+        "taiwan",
+        "peru",
+        "europe",
+        "project"
+      ]
+    },
+    {
+      "id": "taiwan",
+      "topic": "world",
+      "chip": "Taiwan",
+      "keywords": [
+        "taiwan",
+        "hualien"
+      ],
+      "questions": [
+        "What did he do in Taiwan?"
+      ],
+      "answer": "In 2018, after the Hualien earthquake, Naoki drew a message of support in GPS art and became known in Taiwan as \"Teacher Naoki\".\n\nIn 2023 he ran 24 marathons in 24 days to complete a 1,135 km lap of the island.",
+      "links": [
+        {
+          "label": "GLOBAL page",
+          "url": "/en/global.html"
+        }
+      ],
+      "next": [
+        "peru",
+        "europe",
+        "countries"
+      ]
+    },
+    {
+      "id": "peru",
+      "topic": "world",
+      "chip": "The giant alpaca in Peru",
+      "keywords": [
+        "peru",
+        "alpaca",
+        "dogs",
+        "scam",
+        "andes",
+        "danger",
+        "dangerous",
+        "safe",
+        "biggest",
+        "largest"
+      ],
+      "questions": [
+        "What did he do in Peru?",
+        "What is his biggest work?"
+      ],
+      "answer": "In 2024 Naoki spent 90 days drawing a 4,600 km alpaca across Peru.\n\nHe got through a $3,000 scam, an attack by wild dogs in the desert, and being stranded at 4,000 m in the Andes. Media in 7 countries covered it.",
+      "links": [
+        {
+          "label": "The Peru story",
+          "url": "/en/jirei-peru.html"
+        }
+      ],
+      "next": [
+        "taiwan",
+        "works",
+        "project"
+      ]
+    },
+    {
+      "id": "america",
+      "topic": "world",
+      "chip": "Works in the USA",
+      "keywords": [
+        "los angeles",
+        "ohtani",
+        "lincoln",
+        "usa+work",
+        "america+draw",
+        "usa+draw"
+      ],
+      "weak": [
+        "usa",
+        "america",
+        "united states"
+      ],
+      "questions": [
+        "What did he draw in America?"
+      ],
+      "answer": "In 2024 he drew Abraham Lincoln and Shohei Ohtani across Los Angeles.",
+      "links": [
+        {
+          "label": "GLOBAL page",
+          "url": "/en/global.html"
+        }
+      ],
+      "next": [
+        "project",
+        "peru",
+        "works"
+      ]
+    },
+    {
+      "id": "europe",
+      "topic": "world",
+      "chip": "Europe and Hong Kong",
+      "keywords": [
+        "europe",
+        "france",
+        "paris",
+        "germany",
+        "spain",
+        "portugal",
+        "italy",
+        "albania",
+        "austria",
+        "hong kong",
+        "asia"
+      ],
+      "questions": [
+        "What did he draw in Europe?",
+        "What did he draw in Hong Kong?"
+      ],
+      "answer": "In September–October 2019 he toured 8 European countries, drawing Mickey Mouse in France, Cristiano Ronaldo in Portugal, Picasso's dove in Spain and more.\n\nIn 2025 he drew a dragon and Snoopy in Hong Kong.",
+      "links": [
+        {
+          "label": "GLOBAL page",
+          "url": "/en/global.html"
+        }
+      ],
+      "next": [
+        "taiwan",
+        "peru",
+        "countries"
+      ]
+    },
+    {
+      "id": "media",
+      "topic": "media",
+      "chip": "Has he been on TV?",
+      "keywords": [
+        "tv",
+        "television",
+        "media",
+        "press",
+        "newspaper",
+        "magazine",
+        "coverage",
+        "featured",
+        "ted",
+        "tedx"
+      ],
+      "questions": [
+        "Has Naoki been on TV?",
+        "What media coverage has he had?"
+      ],
+      "answer": "Yes, he has been featured by more than 160 media outlets, including Nippon TV, TBS, MBS, Kansai TV, NHK, Yahoo! news Japan and MARCA (Spain).\n\nHis TEDx Talk is on the profile page.",
+      "links": [
+        {
+          "label": "Media coverage",
+          "url": "/en/media.html"
+        },
+        {
+          "label": "Profile",
+          "url": "/en/profile.html"
+        }
+      ],
+      "next": [
+        "media_request",
+        "clients",
+        "profile"
+      ]
+    },
+    {
+      "id": "media_request",
+      "topic": "media",
+      "chip": "Request an interview",
+      "keywords": [
+        "interview",
+        "media+request",
+        "press+inquiry",
+        "tv+request",
+        "journalist",
+        "reporter"
+      ],
+      "questions": [
+        "I would like to interview Naoki"
+      ],
+      "answer": "Interview and media requests are welcome.\nPlease choose \"Media Coverage\" on the contact form.",
+      "links": [
+        {
+          "label": "Contact form",
+          "url": "/en/contact.html"
+        }
+      ],
+      "next": [
+        "media",
+        "contact"
+      ]
+    },
+    {
+      "id": "clients",
+      "topic": "booking",
+      "chip": "Past clients",
+      "keywords": [
+        "client",
+        "clients",
+        "partners",
+        "case study",
+        "testimonials",
+        "reviews",
+        "track record"
+      ],
+      "questions": [
+        "Who has he worked with?"
+      ],
+      "answer": "Partners include adidas / Runtastic, Co-op Kobe, Hanshin Holdings, Ikeda City, Miyagi Prefecture, Itami City, Nishinomiya City and Ritsumeikan University.\n\nClient reviews are on the OFFER page.",
+      "links": [
+        {
+          "label": "See services",
+          "url": "/en/offer.html"
+        }
+      ],
+      "next": [
+        "lecture",
+        "plogging",
+        "lecture_price"
+      ]
+    },
+    {
+      "id": "manga",
+      "topic": "manga",
+      "chip": "Read the manga",
+      "keywords": [
+        "manga",
+        "comic",
+        "comics"
+      ],
+      "questions": [
+        "Where can I read the manga?",
+        "Is the manga free?"
+      ],
+      "answer": "The official manga is free to read here: 32 pages, about 5 minutes.\nIt is available in English, Japanese and Spanish.",
+      "links": [
+        {
+          "label": "Read the manga",
+          "url": "/en/manga.html"
+        }
+      ],
+      "next": [
+        "first",
+        "profile",
+        "works"
+      ]
+    },
+    {
+      "id": "news",
+      "topic": "news",
+      "chip": "Latest news",
+      "keywords": [
+        "news",
+        "latest",
+        "recent",
+        "blog",
+        "update",
+        "updates"
+      ],
+      "questions": [
+        "What has he been doing recently?"
+      ],
+      "answer": "Activity reports are on the NEWS page, and daily updates are on Instagram.",
+      "links": [
+        {
+          "label": "NEWS",
+          "url": "/en/news.html"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/gps_naoki/"
+        }
+      ],
+      "next": [
+        "project",
+        "join",
+        "sns"
+      ]
+    },
+    {
+      "id": "contact",
+      "topic": "contact",
+      "chip": "Contact",
+      "keywords": [
+        "contact",
+        "email",
+        "mail",
+        "reach",
+        "get in touch",
+        "inquiry",
+        "phone",
+        "message",
+        "reply"
+      ],
+      "questions": [
+        "How do I contact Naoki?",
+        "When will I get a reply?"
+      ],
+      "answer": "Please use the contact form or email gpsrunnaoki@gmail.com.\nWe reply to form messages within 2–3 business days.",
+      "links": [
+        {
+          "label": "Contact form",
+          "url": "/en/contact.html"
+        },
+        {
+          "label": "Send an email",
+          "url": "mailto:gpsrunnaoki@gmail.com"
+        }
+      ],
+      "next": [
+        "lecture",
+        "media_request",
+        "sns"
+      ]
+    },
+    {
+      "id": "sns",
+      "topic": "contact",
+      "chip": "Social media",
+      "keywords": [
+        "instagram",
+        "youtube",
+        "facebook",
+        "social media",
+        "social",
+        "follow",
+        "channel",
+        "video",
+        "videos"
+      ],
+      "questions": [
+        "Is Naoki on social media?"
+      ],
+      "answer": "Follow the journey here!",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/gps_naoki/"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@gpsrunnertv"
+        },
+        {
+          "label": "Facebook",
+          "url": "https://www.facebook.com/naoki.shimizu.526"
+        }
+      ],
+      "next": [
+        "news",
+        "join",
+        "manga"
+      ]
     }
   ]
 }
